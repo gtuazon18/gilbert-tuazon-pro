@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import {
   ExternalLink, Github, ShoppingBag, Bot, Activity, Video, Calendar, Plane,
   Trophy, Calculator, Layout, Wind, Hotel, Sword, AlertTriangle, Users,
-  FlaskConical, Mic, AudioLines, FileText, ArrowLeft, Search, Home, TrendingUp, BookOpen, Wallet, Tag, MapPin, Heart,
+  FlaskConical, Mic, AudioLines, FileText, ArrowLeft, Search, Home, TrendingUp, BookOpen, Wallet, Tag, MapPin, Heart, Zap,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import Footer from "@/components/Footer";
@@ -22,6 +22,7 @@ interface GalleryProject {
 const galleryProjects: GalleryProject[] = [
   { title: "Lollibong PH", description: "Philippine ecommerce store for Korean-inspired honey-and-herb candies and lollipops, with bundle pricing and COD/GCash checkout.", tech: ["Next.js", "TypeScript", "Ecommerce"], color: "bg-amber-50", icon: Heart, live: "https://www.lollibongph.com/" },
   { title: "Juan AI", description: "Personalized developer mentor for choosing a path, completing focused tasks, and building practical evidence.", tech: ["Next.js", "React", "TypeScript"], color: "bg-orange-50", icon: BookOpen, live: "https://juan-ai.sabsi.sbs/" },
+  { title: "EVCharge", description: "Global EV charging companion with stations in 130+ countries, local-currency costs, and a #1 Navigation ranking in the Philippines.", tech: ["SwiftUI", "Global maps", "#1 Navigation PH"], color: "bg-emerald-50", icon: Zap, appStoreHref: "https://apps.apple.com/ph/app/evcharge-charger-map-costs/id6839464210" },
   { title: "Telezi AI", description: "SwiftUI creator recording assistant for turning ideas into camera-ready scripts and natural teleprompter takes.", tech: ["SwiftUI", "AI", "Teleprompter"], color: "bg-amber-50", icon: Video, github: "https://github.com/gtuazon18/TaraPrompter", live: "https://telezi.ai/", appStoreHref: "https://apps.apple.com/ph/app/telezi-teleprompter-no-ads/id6804414952" },
   { title: "Bree", description: "Private, offline-first breathing companion with gentle exercises, local reflections, and soundscapes.", tech: ["SwiftUI", "Offline-first", "StoreKit"], color: "bg-yellow-50", icon: Activity, live: "http://bree.sabsi.sbs/", appStoreHref: "https://apps.apple.com/ph/app/bree-sleep-meditation/id6806787179" },
   { title: "Fintelligence", description: "AI-powered fintech platform for broker management, financial advisory, and AI-driven financial analysis.", tech: ["React", "Python", "LangChain", "AI/ML"], color: "bg-green-50", icon: TrendingUp, live: "https://fintelligence.com.au/" },
@@ -56,7 +57,7 @@ const projectColumns = [
   {
     title: "Current products",
     accent: "bg-orange-500",
-    projects: ["Lollibong PH", "Juan AI", "Telezi AI", "Bree"],
+    projects: ["Lollibong PH", "Juan AI", "EVCharge", "Telezi AI", "Bree"],
   },
   {
     title: "AI & Intelligence",
